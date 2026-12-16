@@ -1,0 +1,4 @@
+1. Open the chart page, save its HTML.
+2. The script block holds points[] with label, bucket, and a base64 PNG image of the exact revenue digits.
+3. Decode each PNG (python base64) and read the digits visually (no OCR available).
+4. Write values as integers into report.json.
